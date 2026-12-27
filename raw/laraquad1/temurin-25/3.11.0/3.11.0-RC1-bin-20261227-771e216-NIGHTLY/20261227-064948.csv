@@ -1,0 +1,15 @@
+suite,benchmark,warmup_iterations,batch_size,times,allocs_min,allocs_avg,allocs_max,gc_min,gc_avg,gc_max,comp_min,comp_avg,comp_max
+CompilationBenchmarksBigNightly,caskApp,130,1,467.2 465.7 465.7 466.1 465.1 466.9 468.6 462.6 463.9 463.2,101.1,101.1,101.1,0,0,0,17,102.7,211
+CompilationBenchmarksBigNightly,dottyUtils,170,1,1000 998.3 997.4 998.3 998 997.3 996.9 997.3 997.7 996.1,150,150,150,0,0,0,6,70.9,272
+CompilationBenchmarksBigNightly,fansi,140,1,969 966.1 966.3 965.9 964.9 967.7 962.1 965.4 963.2 967.9,152.7,152.7,152.9,0,0,0,422,521.9,713
+CompilationBenchmarksBigNightly,parallelCollections,100,1,4329 4331 4328 4346 4335 4331 4329 4330 4330 4332,592.2,592.2,592.2,0,0,0,23,83.9,195
+CompilationBenchmarksBigNightly,re2s,60,1,1745 1746 1743 1738 1732 1733 1727 1840 1782 1751,248.4,248.4,248.4,0,0,0,52,139.7,273
+CompilationBenchmarksBigNightly,scalaToday,130,1,2925 2963 2922 2939 2973 2968 2959 2970 2961 2974,484.7,484.8,484.8,0,0,0,12,167.8,542
+CompilationBenchmarksBigNightly,scalaYaml,40,1,4196 4112 4123 4106 4102 4285 4118 4094 4193 4142,536.9,537.4,537.5,0,0,0,52,501.1,988
+CompilationBenchmarksBigNightly,sourcecode,100,1,799.7 797.5 801.4 799.5 800 815.9 878.2 807.5 823.9 798.3,151.9,151.9,151.9,0,0,0,13,111.3,316
+CompilationBenchmarksBigNightly,tastyQuery,60,1,4867 4879 4866 4830 4821 4812 4812 4810 4815 4812,636.3,636.3,636.3,0,0,0,14,167.5,525
+CompilationBenchmarksBigNightly,tictactoe,130,1,981.3 979.8 982.5 980.8 978.2 981.7 978.2 977.6 978.4 977,209.5,209.5,209.6,0,0,0,2,169.2,448
+CompilationBenchmarksSmallNightly,helloWorld,150,1,62.77 62.15 62.22 61.86 64.65 62.92 63.52 63.53 64.02 63.07,16.7,16.7,16.7,0,0,0,1,20.2,41
+CompilationBenchmarksSmallNightly,implicitInductive,150,1,854.8 854.7 854.5 853.6 853.7 853.6 854.1 853.9 853.9 854.2,56.48,56.48,56.48,0,0,0,2,44.7,140
+CompilationBenchmarksSmallNightly,matchTypeSort,150,1,486.4 485.2 485.1 485.2 485.7 485.7 487.2 485.3 484.5 484.6,96.6,96.6,96.6,0,0,0,4,56.1,110
+CompilationBenchmarksSmallNightly,patmatexhaust,150,1,280.5 292.6 280.7 284.2 278 278.3 277.7 276.8 279.1 278.8,58.71,58.73,58.87,0,0,0,8,110.3,413
